@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICE Lounge — Tela ICE</title>
+  <link rel="stylesheet" href="src/Styles/global.css" />
+  <link rel="stylesheet" href="src/Styles/ice.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#topo" class="brand" aria-label="ICE Lounge">
+       <img class="brand__logo" src="./src/assets/images/image 27.svg" alt="ICE Lounge">
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#contato">Contato</a>
+        <a href="index.html">Drip Burguer</a>
+      </nav>
+
+      <div class="auth-actions">
+        <a href="#login" class="btn-link">Login</a>
+        <a href="#cadastro" class="btn-pill-outline">Cadastrar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__title">O LADO MAIS FRIO E<br />GOSTOSO DA VIDA.</h1>
+          <p class="hero__text">
+            Sobremesas geladas, combinações cremosas e experiências refrescantes
+            feitas para surpreender em cada colherada e momento do dia.
+          </p>
+          <a href="#catalogo" class="btn-cta">Ver catálogo</a>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero-emblem">
+           <img class="hero__logo" src="./src/assets/images/image 27.svg" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo -->
+    <section id="catalogo" class="catalog">
+      <div class="container">
+        <h2 class="catalog__heading">CATÁLOGO</h2>
+
+        <div class="catalog-grid">
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 26 (1).svg" alt="Ice Flow Sundae" />
+            </div>
+            <h3 class="product-card__title">ICE FLOW SUNDAE</h3>
+            <p class="product-card__price">Valor: <span>R$ 22,90</span></p>
+            <a href="#comprar-ice-flow-sundae" class="btn-buy">COMPRAR</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 24.svg" alt="Mousse Neve Belga" />
+            </div>
+            <h3 class="product-card__title">MOUSSE NEVE BELGA</h3>
+            <p class="product-card__price">Valor: <span>R$ 18,90</span></p>
+            <a href="#comprar-mousse-neve-belga" class="btn-buy">COMPRAR</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 22 (1).svg" alt="Brownie Snow Ice" />
+            </div>
+            <h3 class="product-card__title">BROWNIE SNOW ICE</h3>
+            <p class="product-card__price">Valor: <span>R$ 24,90</span></p>
+            <a href="#comprar-brownie-snow-ice" class="btn-buy">COMPRAR</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 23 (1).svg" alt="Taça Diamante Polar" />
+            </div>
+            <h3 class="product-card__title">TAÇA DIAMANTE POLAR</h3>
+            <p class="product-card__price">Valor: <span>R$ 19,90</span></p>
+            <a href="#comprar-taca-diamante-polar" class="btn-buy">COMPRAR</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 25.svg" alt="Cole Palmer 3Chip" />
+            </div>
+            <h3 class="product-card__title">COLE PALMER 3CHIP</h3>
+            <p class="product-card__price">Valor: <span>R$ 29,90</span></p>
+            <a href="compraice.html" class="btn-buy">COMPRAR</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 21 (1).svg" alt="Marmita de Gelo" />
+            </div>
+            <h3 class="product-card__title">MARMITA DE GELO</h3>
+            <p class="product-card__price">Valor: <span>R$ 31,90</span></p>
+            <a href="#comprar-marmita-de-gelo" class="btn-buy">COMPRAR</a>
+          </article>
+        </div>
+
+        <div class="carousel-dots" aria-label="Paginação do catálogo">
+          <span class="dot is-active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="sobre" class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img class="brand__logo brand__logo--sm" src="./src/assets/images/image 27.svg" alt="ICE Lounge" />
+        <p class="footer__copy">
+          Na ICE Lounge, cada sobremesa gelada é feita para refrescar e adoçar o seu dia.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Institucional</h4>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#catalogo">Cardápio</a></li>
+          <li><a href="#contato">Unidades</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Suporte</h4>
+        <ul>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#termos">Termos</a></li>
+          <li><a href="#privacidade">Privacidade</a></li>
+        </ul>
+      </div>
+
+      <div id="contato" class="footer__col">
+        <h4 class="footer__title">Redes sociais</h4>
+        <p class="footer__hint">Acompanhe novidades e lançamentos.</p>
+        <div class="social-row">
+          <a href="#instagram" aria-label="Instagram">IG</a>
+          <a href="#tiktok" aria-label="TikTok">TT</a>
+          <a href="#facebook" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drip Burguer — Alta Fidelidade</title>
+  <link rel="stylesheet" href="src/Styles/global.css" />
+  <link rel="stylesheet" href="src/Styles/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#topo" class="brand" aria-label="Drip Burguer">
+        <img class="brand__logo" src="./src/assets/images/image 21.svg" alt="Drip Burguer" />
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#contato">Contato</a>
+        <a href="ice.html">ICE Lounge</a>
+      </nav>
+
+      <div class="auth-actions">
+        <a href="#login" class="btn-link">Login</a>
+        <a href="#cadastro" class="btn-pill-outline">Cadastrar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__title">SABOR URBANO.<br />SUCULÊNCIA REAL.</h1>
+          <p class="hero__text">
+            Hambúrgueres artesanais preparados na chapa com carne suculenta, pão macio,
+            queijo derretido e molhos especiais feitos para quem busca sabor intenso.
+          </p>
+          <a href="#catalogo" class="btn-cta">Ver catálogo</a>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero-emblem">
+            <img class="hero__logo" src="./src/assets/images/image 21.svg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo -->
+    <section id="catalogo" class="catalog">
+      <div class="container">
+        <h2 class="catalog__heading">CATÁLOGO</h2>
+
+        <div class="catalog-grid">
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 13.svg" alt="Burker 777-666" />
+            </div>
+            <h3 class="product-card__title">BURGER 777-666</h3>
+            <p class="product-card__price">Valor: <span>R$ 34,90</span></p>
+            <a href="./src/assets/images/image 14.svg" class="btn-buy">COMPRAR</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 15.svg" alt="Duplo X Drip 8" />
+            </div>
+            <h3 class="product-card__title">DUPLO X DRIP 8</h3>
+            <p class="product-card__price">Valor: <span>R$ 38,90</span></p>
+            <a href="#comprar-duplo-x-drip-8" class="btn-buy">COMPRAR</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 18.svg" alt="Corte Brasa" />
+            </div>
+            <h3 class="product-card__title">CORTE BRASA</h3>
+            <p class="product-card__price">Valor: <span>R$ 29,90</span></p>
+            <a href="#comprar-corte-brasa" class="btn-buy">COMPRAR</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 19.svg" alt="Platinão" />
+            </div>
+            <h3 class="product-card__title">PLATINÃO</h3>
+            <p class="product-card__price">Valor: <span>R$ 42,90</span></p>
+            <a href="#comprar-platinao" class="btn-buy">COMPRAR</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 18.svg" alt="Esquina Drip" />
+            </div>
+            <h3 class="product-card__title">ESQUINA DRIP</h3>
+            <p class="product-card__price">Valor: <span>R$ 26,90</span></p>
+            <a href="#comprar-esquina-drip" class="btn-buy">COMPRAR</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img">
+              <img src="./src/assets/images/image 15.svg" alt="Armado Combo" />
+            </div>
+            <h3 class="product-card__title">ARMADO COMBO</h3>
+            <p class="product-card__price">Valor: <span>R$ 29,90</span></p>
+            <a href="#comprar-armado-combo" class="btn-buy">COMPRAR</a>
+          </article>
+        </div>
+
+        <div class="carousel-dots" aria-label="Paginação do catálogo">
+          <span class="dot is-active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="sobre" class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img class="brand__logo brand__logo--sm" src="./src/assets/images/image 21.svg" alt="Drip Burguer" />
+        <p class="footer__copy">
+          Na Drip Burguer, cada lanche é preparado na hora com foco em sabor, textura e experiência urbana.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Institucional</h4>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#catalogo">Cardápio</a></li>
+          <li><a href="#contato">Unidades</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Suporte</h4>
+        <ul>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#termos">Termos</a></li>
+          <li><a href="#privacidade">Privacidade</a></li>
+        </ul>
+      </div>
+
+      <div id="contato" class="footer__col">
+        <h4 class="footer__title">Redes sociais</h4>
+        <p class="footer__hint">Acompanhe novidades e lançamentos.</p>
+        <div class="social-row">
+          <a href="#instagram" aria-label="Instagram">IG</a>
+          <a href="#tiktok" aria-label="TikTok">TT</a>
+          <a href="#facebook" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
